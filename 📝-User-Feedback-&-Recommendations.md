@@ -5,12 +5,12 @@ The User Feedback & Recommendations feature provides actionable advice to users 
 The feature evaluates a password and checks for weaknesses using predefined security best practices. If weaknesses are found, it generates specific recommendations.
 
 ### ✅ Criteria for Feedback:
-Short Passwords: If a password is too short, the user is advised to increase its length.
-Missing Uppercase Letters: If no uppercase letters are detected, the user is encouraged to add some.
-Missing Lowercase Letters: If no lowercase letters are included, the user receives a recommendation to add them.
-Lack of Numbers: If the password does not contain digits, the user is advised to include some.
-No Special Characters: If the password lacks special characters, the user is prompted to add symbols.
-Common Password Detection: If the password is too common, the user is urged to choose a more unique one.
+* Short Passwords: If a password is too short, the user is advised to increase its length.
+* Missing Uppercase Letters: If no uppercase letters are detected, the user is encouraged to add some.
+* Missing Lowercase Letters: If no lowercase letters are included, the user receives a recommendation to add them.
+* Lack of Numbers: If the password does not contain digits, the user is advised to include some.
+* No Special Characters: If the password lacks special characters, the user is prompted to add symbols.
+* Common Password Detection: If the password is too common, the user is urged to choose a more unique one.
 ## 🛠️ Implementation Details
 A new function called provide_password_feedback(password) was added to utils.py. It analyzes the password and returns a list of recommendations.
 ```
