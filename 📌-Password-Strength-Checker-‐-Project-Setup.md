@@ -1,4 +1,3 @@
-# 📌 Password Strength Checker - Project Setup
 
 ## 🚀 Project Overview
 The **Password Strength Checker** evaluates password security based on different factors:
