@@ -40,63 +40,22 @@ Follow these steps to get the project running locally.
 git clone https://github.com/Santiago-Olivera/password-strength-checker.git
 cd password-strength-checker
 ```
-
-### 2️⃣ Create a Virtual Environment
-This isolates dependencies to avoid conflicts.
-```bash
-python -m venv venv
-venv\Scripts\activate  # For Windows
-# source venv/bin/activate  (For Mac/Linux)
+### 2️⃣ Create a Virtual Environment & Install Dependencies
 ```
+python -m venv venv  
+venv\Scripts\activate  # For Windows  
+# source venv/bin/activate  (For Mac/Linux)  
 
-### 3️⃣ Install Dependencies
-```bash
-pip install streamlit
-pip freeze > requirements.txt
-```
+pip install -r requirements.txt  
 
-### 4️⃣ Set Up Project Structure
-Run the following to create the necessary files and folders:
-```bash
-mkdir src
-cd src
-echo. > app.py
-echo. > utils.py
-cd ..
-echo. > .gitignore
-echo. > README.md
 ```
-Then, update `.gitignore` with:
-```
-venv/
-__pycache__/
-.env
-```
-
-### 5️⃣ Create the First Streamlit App
-Edit `src/app.py` and add:
-```python
-import streamlit as st
-
-st.title("🔐 Password Strength Checker")
-st.write("Introduce a password to check its security.")
-```
-
-### 6️⃣ Run the Streamlit App
+### 
+### 3️⃣ Run the Application
 ```bash
 streamlit run src/app.py
 ```
-Your browser should open with the basic UI. 🎉
+Your browser should open with the app 🎉
 
 ---
 
-## 🔄 Committing & Pushing Changes
-After setting up, commit the changes and push the feature branch.
-```bash
-git add .
-git commit -m "Setup Streamlit project"
-git push origin setup-streamlit
-```
-
-Then, create a **Pull Request** to merge it into `main`. 🚀
 
