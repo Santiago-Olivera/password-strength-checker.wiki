@@ -37,8 +37,10 @@ def provide_password_feedback(password):
 
 ## 📌 Integration in app.py
 This function is now used in app.py to provide real-time suggestions to users when evaluating their passwords.
+```
 feedback = provide_password_feedback(password)
 if feedback:
     st.subheader("💡 Suggestions to Improve Your Password")
     for tip in feedback:
         st.write(f"- {tip}")
+```
